@@ -1,0 +1,119 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: #1f2a44;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 24px 12px;
+}
+
+.calc {
+  width: 100%;
+  max-width: 340px;
+  background: #2b3858;
+  border-radius: 18px;
+  padding: 16px;
+}
+
+.screen {
+  background: #e9e4d4;
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  text-align: right;
+  min-height: 90px;
+  overflow: hidden;
+}
+
+.prev {
+  color: #6d6a5e;
+  font-size: 15px;
+  min-height: 20px;
+}
+
+.curr {
+  color: #1c1c1c;
+  font-size: 38px;
+  margin-top: 8px;
+  word-wrap: break-word;
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.key {
+  border: none;
+  border-radius: 10px;
+  padding: 16px 0;
+  font-size: 19px;
+  background: #3d4c72;
+  color: white;
+  cursor: pointer;
+}
+
+.key:active {
+  transform: scale(0.95);
+}
+
+.key.op {
+  background: #4f6194;
+}
+
+.key.clear {
+  background: #c0554a;
+}
+
+.key.equal {
+  grid-column: 1 / -1;
+  background: #f0b429;
+  color: #1c1c1c;
+  font-weight: bold;
+}
+
+.history {
+  width: 100%;
+  max-width: 340px;
+  background: #2b3858;
+  border-radius: 18px;
+  padding: 14px 16px;
+  color: #dfe3ee;
+}
+
+.history-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.history-top button {
+  background: none;
+  border: 1px solid #6c7ba3;
+  color: #dfe3ee;
+  border-radius: 6px;
+  padding: 3px 10px;
+  cursor: pointer;
+}
+
+#historyList {
+  list-style: none;
+  max-height: 150px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+
+#historyList li {
+  padding: 6px 0;
+  border-bottom: 1px solid #3d4c72;
+}
